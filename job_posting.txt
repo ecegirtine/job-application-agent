@@ -1,0 +1,13 @@
+Position: Junior Data Analyst
+
+Company: ABC Technology
+
+Requirements:
+- SQL knowledge
+- Excel skills
+- Data analysis and reporting skills
+- Teamwork
+- Willingness to learn
+
+Job Description:
+The candidate will analyze datasets, prepare reports, and provide insights to business teams.

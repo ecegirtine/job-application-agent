@@ -1,0 +1,14 @@
+Full Name: Ece Girtine
+
+Education:
+Dokuz Eylul University, Computer Science
+
+Skills:
+SQL, Excel, Python, Power BI, Google Ads, Meta Ads, data analysis, reporting
+
+Projects:
+Worked on the PlaySight project, including game data analysis, data preprocessing, model experiments, and interface development.
+
+Certificates:
+Akbank & Microsoft AI Academy Data Analyst Program
+BusinessUp E-Commerce and Digital Marketing Training
